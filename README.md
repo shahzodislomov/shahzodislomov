@@ -79,7 +79,12 @@
 </td>
 </tr>
 </table>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/chess?username=shahzodislomov&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F155944555%3Fu%3D2ad1a07c57539e73710148968aefab39a5fd9a3d%26v%3D4&v=cinematic-chess-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/chess?username=shahzodislomov&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F155944555%3Fu%3D2ad1a07c57539e73710148968aefab39a5fd9a3d%26v%3D4&v=cinematic-chess-1&mode=dark" width="100%" alt="shahzodislomov animated chess replay" />
+</picture>
 
+<p align="center"><sub>─────── ◇ ───────</sub></p>
 <h2>Signal</h2>
 
 <p align="center">
