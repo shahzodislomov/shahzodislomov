@@ -1,113 +1,60 @@
 <div align="center">
-<picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/hero?username=shahzodislomov&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F155944555%3Fu%3D2ad1a07c57539e73710148968aefab39a5fd9a3d%26v%3D4&mode=light" />
-    <img src="https://www.gitskins.com/api/section/hero?username=shahzodislomov&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F155944555%3Fu%3D2ad1a07c57539e73710148968aefab39a5fd9a3d%26v%3D4&mode=dark" width="100%" alt="shahzodislomov — profile" />
-  </picture>
 
-<h1>shahzodislomov</h1>
-<p><strong>Frontend or full-stack engineer</strong></p>
-<p>Building useful things with TypeScript and shipping in public.</p>
+# Shahzod Islomov
 
+**Software engineer · Security enthusiast**
 
-<table width="100%">
-<tr>
-<td width="25%" align="center"><strong>9</strong><br /><sub>Followers</sub></td>
-<td width="25%" align="center"><strong>51</strong><br /><sub>Repositories</sub></td>
-<td width="25%" align="center"><strong>29</strong><br /><sub>Stars</sub></td>
-<td width="25%" align="center"><strong>264</strong><br /><sub>Contributions</sub></td>
-</tr>
-</table>
+I build useful products with TypeScript and explore how to make software safer.
 
-<p><a href="https://github.com/shahzodislomov">GitHub</a></p>
+[![GitHub](https://img.shields.io/badge/GitHub-shahzodislomov-181717?style=flat-square&logo=github)](https://github.com/shahzodislomov)
+[![Location](https://img.shields.io/badge/Location-Uzbekistan-2ea44f?style=flat-square)](https://github.com/shahzodislomov)
+
 </div>
 
-<h2>Building in public</h2>
+---
 
-<table width="100%">
-<tr>
-<td width="62%" valign="top">
-<p>Building useful things with TypeScript and shipping in public.</p>
-<p><strong>Focus:</strong> TypeScript · JavaScript · CSS</p>
-<p><sub>Designed to make the work, momentum, and next conversation easy to find.</sub></p>
-</td>
-<td width="38%" valign="top">
-<img src="https://www.gitskins.com/api/section/portrait?username=shahzodislomov&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F155944555%3Fu%3D2ad1a07c57539e73710148968aefab39a5fd9a3d%26v%3D4&color=1&v=showcase-portrait-1" width="100%" alt="shahzodislomov animated colored ASCII portrait" />
-</td>
-</tr>
-</table>
+### What I’m focused on
 
-<h2>What I’m shipping</h2>
+- **Building:** full-stack web apps and a cybersecurity training lab
+- **Developing with:** TypeScript, React, Next.js, Node.js, and PostgreSQL
+- **Learning through:** web security, CTFs, and hands-on labs
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/highlights?username=shahzodislomov&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F155944555%3Fu%3D2ad1a07c57539e73710148968aefab39a5fd9a3d%26v%3D4&items=TypeScript%3A%3A51%20public%20repositories%7Cbluepeak-trucking%3A%3AFeatured%20project%7CImpact%3A%3A29%20stars%20%C2%B7%2073%20active%20days" width="100%" alt="Highlights" />
-</p>
+### Selected work
 
-<h2>Featured work</h2>
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [**vulntrack**](https://github.com/shahzodislomov/vulntrack) | A security-focused project | TypeScript |
+| [**bluepeak-trucking**](https://github.com/shahzodislomov/bluepeak-trucking) | Logistics platform | TypeScript |
+| [**cyberpunk-chat**](https://github.com/shahzodislomov/cyberpunk-chat) | Real-time chat with a cyberpunk aesthetic | TypeScript |
+| [**dele-to**](https://github.com/shahzodislomov/dele-to) | Task management app | TypeScript |
+| [**Burp Suite Certified Practitioner Guide**](https://github.com/shahzodislomov/BurpSuiteCertifiedPractitioner) | Exam and PortSwigger Labs study guide | Security |
+| [**offensive-python**](https://github.com/shahzodislomov/offensive-python) | Python security tooling and experiments | Python |
 
-<table width="100%">
-<tr>
-<td width="58%" valign="top">
-<img src="https://www.gitskins.com/api/section/projects?username=shahzodislomov&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F155944555%3Fu%3D2ad1a07c57539e73710148968aefab39a5fd9a3d%26v%3D4" width="100%" alt="Featured projects" />
-</td>
-<td width="42%" valign="top">
-<h3><a href="https://github.com/shahzodislomov/bluepeak-trucking"><strong>bluepeak-trucking</strong></a></h3>
-<p>A project built and shared in public.</p>
-<p><sub>TypeScript · ⭐ 0 stars · 0 forks</sub></p>
-<p><a href="https://github.com/shahzodislomov/bluepeak-trucking">View project →</a></p>
-</td>
-</tr>
-</table>
+### Toolbox
 
-<h2>Selected work</h2>
+**Frontend**  
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=222)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react)
+![Next.js](https://img.shields.io/badge/Next.js-111?style=flat-square&logo=nextdotjs)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
-<table width="100%">
-<tr>
-<td width="33%" valign="top">
-<h3><a href="https://github.com/shahzodislomov/bluepeak-trucking"><strong>bluepeak-trucking</strong></a></h3>
-<p>A project built and shared in public.</p>
-<p><sub>TypeScript · ⭐ 0</sub></p>
-</td>
-<td width="33%" valign="top">
-<h3><a href="https://github.com/shahzodislomov/cyberpunk-chat"><strong>cyberpunk-chat</strong></a></h3>
-<p>Vly project: Cyberpunk Chat</p>
-<p><sub>TypeScript · ⭐ 0</sub></p>
-</td>
-<td width="33%" valign="top">
-<h3><a href="https://github.com/shahzodislomov/dele-to"><strong>dele-to</strong></a></h3>
-<p>A project built and shared in public.</p>
-<p><sub>TypeScript · ⭐ 0</sub></p>
-</td>
-</tr>
-</table>
-<picture>
-<h2>Signal</h2>
+**Backend & data**  
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=shahzodislomov&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F155944555%3Fu%3D2ad1a07c57539e73710148968aefab39a5fd9a3d%26v%3D4" width="100%" alt="29 stars across 51 repositories" />
-</p>
+**Security & tools**  
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white)
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white)
 
-<h2>Stack</h2>
+---
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=shahzodislomov&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F155944555%3Fu%3D2ad1a07c57539e73710148968aefab39a5fd9a3d%26v%3D4" width="100%" alt="Language stack" />
-</p>
+<div align="center">
 
-<h2>Activity</h2>
+*Building in public from Uzbekistan.*  
+[Browse my repositories →](https://github.com/shahzodislomov?tab=repositories)
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=shahzodislomov&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F155944555%3Fu%3D2ad1a07c57539e73710148968aefab39a5fd9a3d%26v%3D4&mode=light" />
-    <img src="https://www.gitskins.com/api/section/heatmap?username=shahzodislomov&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F155944555%3Fu%3D2ad1a07c57539e73710148968aefab39a5fd9a3d%26v%3D4&mode=dark" width="100%" alt="264 contributions in the last year" />
-  </picture>
-</p>
-
-<hr />
-
-<table width="100%">
-<tr>
-<td width="62%" valign="middle"><h2>Let’s build something</h2><p>Open to thoughtful collaboration, ambitious products, and useful open-source work.</p></td>
-<td width="38%" valign="middle" align="right"><a href="https://github.com/shahzodislomov">GitHub</a></td>
-</tr>
-</table>
-
-<p align="center"><sub>shahzodislomov · live profile data, designed with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
+</div>
